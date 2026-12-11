@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaitanya Bharath Gopu: independent researcher, open-source tools and preprints</title>
+<meta name="description" content="Chaitanya Bharath Gopu, independent researcher and IEEE Senior Member. Open-source Rust, Go and Python tools for MCP tool-call policy, log redaction and parsing, and six preprints on dependability and infrastructure-as-code security.">
+<link rel="canonical" href="https://gchaitanyabharath9.github.io/">
+<meta property="og:title" content="Chaitanya Bharath Gopu">
+<meta property="og:description" content="Independent researcher, IEEE Senior Member. Open-source tools and preprints on dependability and infrastructure-as-code security.">
+<meta property="og:url" content="https://gchaitanyabharath9.github.io/">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Chaitanya Bharath Gopu",
+  "url": "https://gchaitanyabharath9.github.io/",
+  "jobTitle": "Independent researcher",
+  "memberOf": {"@type": "Organization", "name": "IEEE", "description": "Senior Member"},
+  "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0004-2511-3850"},
+  "knowsAbout": ["Software dependability", "Infrastructure as code security", "Static analysis", "Distributed systems", "Model Context Protocol", "Rust"],
+  "sameAs": [
+    "https://orcid.org/0009-0004-2511-3850",
+    "https://github.com/gchaitanyabharath9",
+    "https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/",
+    "https://chaitanyabharathgopu.hashnode.dev",
+    "https://huggingface.co/CHAITANYABHARATHGOPU",
+    "https://crates.io/users/gchaitanyabharath9",
+    "https://pypi.org/project/tool-call-eval/",
+    "https://stackoverflow.com/users/26852361/chaitanya-bharath-gopu",
+    "https://medium.com/@gchaitanyabharath9"
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.9rem; margin-bottom: .2rem; }
+  .sub { margin-top: 0; opacity: .75; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding-bottom: .3rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .45rem 0; }
+  code { font-size: .9em; }
+  a { color: inherit; text-underline-offset: 3px; }
+  .links a { margin-right: .9rem; white-space: nowrap; }
+  footer { margin-top: 3rem; font-size: .85rem; opacity: .7; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Chaitanya Bharath Gopu</h1>
+  <p class="sub">Independent researcher · IEEE Senior Member</p>
+  <p class="links">
+    <a href="https://orcid.org/0009-0004-2511-3850">ORCID</a>
+    <a href="https://github.com/gchaitanyabharath9">GitHub</a>
+    <a href="https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/">LinkedIn</a>
+    <a href="https://chaitanyabharathgopu.hashnode.dev">Blog</a>
+    <a href="https://huggingface.co/CHAITANYABHARATHGOPU">Hugging Face</a>
+  </p>
+</header>
+
+<main>
+<p>I study how cloud and infrastructure systems fail, and build small, tested open-source tools in Rust, Go and Python. Each repository states its method and its limits.</p>
+
+<h2>Open-source tools (Apache-2.0)</h2>
+<ul>
+  <li><a href="https://github.com/gchaitanyabharath9/mcp-guard-cli"><strong>mcp-guard-cli</strong></a>: fail-closed policy checks for Model Context Protocol tool calls, with SQL checked on the syntax tree. <code>cargo install mcp-guard-cli</code></li>
+  <li><a href="https://github.com/gchaitanyabharath9/decimal-ledger-diff"><strong>decimal-ledger-diff</strong></a>: order-independent ledger diffs with exact decimal arithmetic. <code>cargo install decimal-ledger-diff</code></li>
+  <li><a href="https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber"><strong>cf-tail-pii-scrubber</strong></a>: dependency-free Rust/WASM redaction of secrets and emails in Cloudflare Tail Worker logs.</li>
+  <li><a href="https://github.com/gchaitanyabharath9/go-telemetry-redact"><strong>go-telemetry-redact</strong></a>: Go library and CLI that redacts secrets from log lines, JSON logs and span attributes.</li>
+  <li><a href="https://github.com/gchaitanyabharath9/tool-call-eval"><strong>tool-call-eval</strong></a>: a test harness for agent tool-call guards. <code>pip install tool-call-eval</code></li>
+  <li>Also: <a href="https://github.com/gchaitanyabharath9/hybrid-search">hybrid-search</a>, <a href="https://github.com/gchaitanyabharath9/mcp-client-stdio">mcp-client-stdio</a>, <a href="https://github.com/gchaitanyabharath9/ollama-router">ollama-router</a>, <a href="https://github.com/gchaitanyabharath9/x12-edifact-parser">x12-edifact-parser</a>, <a href="https://github.com/gchaitanyabharath9/rfp-requirements">rfp-requirements</a>.</li>
+</ul>
+
+<h2>Preprints (Zenodo, CC BY 4.0)</h2>
+<ul>
+  <li>Different Rules, Same Blind Spots: Measured Common-Mode Failure of Infrastructure-as-Code Misconfiguration Detectors. <a href="https://doi.org/10.5281/zenodo.25073866">doi:10.5281/zenodo.25073866</a></li>
+  <li>How Much Do Cells Buy? Blast Radius and Availability Limits of a Four-Plane Reference Architecture. <a href="https://doi.org/10.5281/zenodo.24950540">doi:10.5281/zenodo.24950540</a></li>
+  <li>Fail-Closed Gates and Unblockable Rollback for Staged Modernization: Two State Machines Proved and Checked Exhaustively on Small Models. <a href="https://doi.org/10.5281/zenodo.24950554">doi:10.5281/zenodo.24950554</a></li>
+  <li>Recall, Storage and Budget Limits of Error-Biased Tail Sampling: Analysis, Collector Measurements and a Public-Trace Check. <a href="https://doi.org/10.5281/zenodo.24950556">doi:10.5281/zenodo.24950556</a></li>
+  <li>Bounding Cutover Loss by Cohort Fraction in Strangler-Style Traffic Shifting. <a href="https://doi.org/10.5281/zenodo.24950561">doi:10.5281/zenodo.24950561</a></li>
+  <li>The Resilience Premium as a Control Set-Point: Closed-Form Headroom and the Stability Region of a PI Capacity Controller. <a href="https://doi.org/10.5281/zenodo.24950563">doi:10.5281/zenodo.24950563</a></li>
+</ul>
+
+<h2>Writing</h2>
+<ul>
+  <li><a href="https://chaitanyabharathgopu.hashnode.dev">Articles on Hashnode</a>, also on DEV and Medium.</li>
+</ul>
+</main>
+
+<footer>Last updated December 2026.</footer>
+</body>
+</html>
